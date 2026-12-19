@@ -1,0 +1,2261 @@
+{
+  "date": "2026-12-19",
+  "brands": {
+    "Wax London": {
+      "status": "ok",
+      "products": 824,
+      "catalogue": 824,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Percival": {
+      "status": "ok",
+      "products": 960,
+      "catalogue": 960,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Alex Mill": {
+      "status": "ok",
+      "products": 1015,
+      "catalogue": 1015,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Rains": {
+      "status": "ok",
+      "products": 80,
+      "catalogue": 80,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Oliver Spencer": {
+      "status": "ok",
+      "products": 520,
+      "catalogue": 520,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Universal Works": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Sunspel": {
+      "status": "ok",
+      "products": 2491,
+      "catalogue": 2491,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Kestin": {
+      "status": "ok",
+      "products": 147,
+      "catalogue": 147,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Drake's": {
+      "status": "ok",
+      "products": 2171,
+      "catalogue": 2171,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Norse Projects": {
+      "status": "ok",
+      "products": 665,
+      "catalogue": 665,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "De Bonne Facture": {
+      "status": "failed",
+      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.debonnefacture.com'. (_ssl.c:1011)>",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Colhay's": {
+      "status": "ok",
+      "products": 79,
+      "catalogue": 79,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Albam": {
+      "status": "ok",
+      "products": 61,
+      "catalogue": 61,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Folk": {
+      "status": "ok",
+      "products": 1395,
+      "catalogue": 1395,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Private White V.C.": {
+      "status": "ok",
+      "products": 281,
+      "catalogue": 281,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Uskees": {
+      "status": "ok",
+      "products": 236,
+      "catalogue": 236,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Peregrine": {
+      "status": "ok",
+      "products": 116,
+      "catalogue": 116,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Howlin'": {
+      "status": "failed",
+      "reason": "not JSON (text/html; charset=utf-8)",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Arpenteur": {
+      "status": "failed",
+      "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Nigel Cabourn": {
+      "status": "ok",
+      "products": 0,
+      "catalogue": 0,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "YMC": {
+      "status": "ok",
+      "products": 490,
+      "catalogue": 490,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Studio Nicholson": {
+      "status": "ok",
+      "products": 1321,
+      "catalogue": 1321,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Mfpen": {
+      "status": "ok",
+      "products": 241,
+      "catalogue": 241,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "Aim\u00e9 Leon Dore": {
+      "status": "ok",
+      "products": 1146,
+      "catalogue": 1146,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Rowing Blazers": {
+      "status": "ok",
+      "products": 684,
+      "catalogue": 684,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Anglo-Italian": {
+      "status": "ok",
+      "products": 303,
+      "catalogue": 303,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Taylor Stitch": {
+      "status": "ok",
+      "products": 3000,
+      "catalogue": 3890,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Spoke": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Todd Snyder": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Sirplus": {
+      "status": "ok",
+      "products": 461,
+      "catalogue": 461,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Spier & Mackay": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Luca Faloni": {
+      "status": "failed",
+      "reason": "HTTP Error 403: Forbidden",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Buck Mason": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Saturdays NYC": {
+      "status": "ok",
+      "products": 249,
+      "catalogue": 249,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Corridor": {
+      "status": "ok",
+      "products": 475,
+      "catalogue": 475,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Grenson": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Velasca": {
+      "status": "ok",
+      "products": 1616,
+      "catalogue": 1616,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "A Kind of Guise": {
+      "status": "ok",
+      "products": 666,
+      "catalogue": 666,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "The Workers Club": {
+      "status": "ok",
+      "products": 164,
+      "catalogue": 164,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Berg & Berg": {
+      "status": "failed",
+      "reason": "not JSON (text/html)",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Asket": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Rixo": {
+      "status": "ok",
+      "products": 809,
+      "catalogue": 809,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Kitri": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 221,
+      "last_ok": "2026-12-04",
+      "fail_days": 15
+    },
+    "Damson Madder": {
+      "status": "ok",
+      "products": 659,
+      "catalogue": 659,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Nobody's Child": {
+      "status": "ok",
+      "products": 3000,
+      "catalogue": 3796,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "With Nothing Underneath": {
+      "status": "ok",
+      "products": 210,
+      "catalogue": 210,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Navygrey": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Lisou": {
+      "status": "failed",
+      "reason": "<urlopen error timed out>",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Musier Paris": {
+      "status": "failed",
+      "reason": "<urlopen error [Errno -2] Name or service not known>",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Aligne": {
+      "status": "failed",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Omnes": {
+      "status": "ok",
+      "products": 811,
+      "catalogue": 811,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Paloma Wool": {
+      "status": "ok",
+      "products": 1000,
+      "catalogue": 1000,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "Kowtow": {
+      "status": "ok",
+      "products": 308,
+      "catalogue": 308,
+      "currency": "NZD",
+      "last_ok": "2026-12-19"
+    },
+    "Rouje": {
+      "status": "ok",
+      "products": 646,
+      "catalogue": 646,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "ME+EM": {
+      "status": "failed",
+      "reason": "not JSON (text/html; charset=utf-8)",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Never Fully Dressed": {
+      "status": "ok",
+      "products": 839,
+      "catalogue": 839,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Anine Bing": {
+      "status": "ok",
+      "products": 673,
+      "catalogue": 673,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Faithfull the Brand": {
+      "status": "ok",
+      "products": 878,
+      "catalogue": 878,
+      "currency": "AUD",
+      "last_ok": "2026-12-19"
+    },
+    "R\u00e9alisation Par": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Doen": {
+      "status": "ok",
+      "products": 1927,
+      "catalogue": 1927,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Staud": {
+      "status": "ok",
+      "products": 1930,
+      "catalogue": 1930,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Cult Gaia": {
+      "status": "ok",
+      "products": 1605,
+      "catalogue": 1605,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Self-Portrait": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Al\u00e9mais": {
+      "status": "ok",
+      "products": 1174,
+      "catalogue": 1174,
+      "currency": "AUD",
+      "last_ok": "2026-12-19"
+    },
+    "Lirika Matoshi": {
+      "status": "ok",
+      "products": 397,
+      "catalogue": 397,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Sleeper": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Hill House Home": {
+      "status": "ok",
+      "products": 1024,
+      "catalogue": 1024,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "With J\u00e9an": {
+      "status": "ok",
+      "products": 327,
+      "catalogue": 327,
+      "currency": "AUD",
+      "last_ok": "2026-12-19"
+    },
+    "Posse": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Bec + Bridge": {
+      "status": "ok",
+      "products": 1271,
+      "catalogue": 1271,
+      "currency": "AUD",
+      "last_ok": "2026-12-19"
+    },
+    "St. Agni": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 46,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Matteau": {
+      "status": "ok",
+      "products": 370,
+      "catalogue": 370,
+      "currency": "AUD",
+      "last_ok": "2026-12-19"
+    },
+    "Jesse Kamm": {
+      "status": "failed",
+      "reason": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Djerf Avenue": {
+      "status": "failed",
+      "reason": "not JSON (text/html)",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Skims": {
+      "status": "ok",
+      "products": 3000,
+      "catalogue": 4686,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Pangaia": {
+      "status": "ok",
+      "products": 367,
+      "catalogue": 367,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Saks Potts": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Stine Goya": {
+      "status": "ok",
+      "products": 285,
+      "catalogue": 285,
+      "currency": "DKK",
+      "last_ok": "2026-12-19"
+    },
+    "Baum und Pferdgarten": {
+      "status": "ok",
+      "products": 535,
+      "catalogue": 535,
+      "currency": "DKK",
+      "last_ok": "2026-12-19"
+    },
+    "Rotate": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Cecilie Bahnsen": {
+      "status": "ok",
+      "products": 485,
+      "catalogue": 485,
+      "currency": "DKK",
+      "last_ok": "2026-12-19"
+    },
+    "Maison Cl\u00e9o": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "By Far": {
+      "status": "ok",
+      "products": 186,
+      "catalogue": 186,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "Mother Denim": {
+      "status": "ok",
+      "products": 1013,
+      "catalogue": 1013,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Agolde": {
+      "status": "ok",
+      "products": 618,
+      "catalogue": 618,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Re/Done": {
+      "status": "ok",
+      "products": 1397,
+      "catalogue": 1397,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Frame": {
+      "status": "ok",
+      "products": 1588,
+      "catalogue": 1588,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Khaite": {
+      "status": "ok",
+      "products": 1261,
+      "catalogue": 1261,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Wray": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Lisa Says Gah": {
+      "status": "ok",
+      "products": 191,
+      "catalogue": 191,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Sister Jane": {
+      "status": "ok",
+      "products": 1407,
+      "catalogue": 1407,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Hush": {
+      "status": "failed",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Albaray": {
+      "status": "ok",
+      "products": 1007,
+      "catalogue": 1007,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Baukjen": {
+      "status": "ok",
+      "products": 871,
+      "catalogue": 871,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Mint Velvet": {
+      "status": "ok",
+      "products": 1989,
+      "catalogue": 1989,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Finery London": {
+      "status": "ok",
+      "products": 610,
+      "catalogue": 610,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Monsoon": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Ghost": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Dissh": {
+      "status": "ok",
+      "products": 2525,
+      "catalogue": 2525,
+      "currency": "AUD",
+      "last_ok": "2026-12-19"
+    },
+    "Peppermayo": {
+      "status": "ok",
+      "products": 3000,
+      "catalogue": 5266,
+      "currency": "AUD",
+      "last_ok": "2026-12-19"
+    },
+    "Princess Polly": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Meshki": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Oh Polly": {
+      "status": "ok",
+      "products": 249,
+      "catalogue": 249,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "House of CB": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Kemi Telford": {
+      "status": "ok",
+      "products": 220,
+      "catalogue": 220,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Beyond Nine": {
+      "status": "failed",
+      "reason": "not JSON (text/html; charset=utf-8)",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Wyse London": {
+      "status": "ok",
+      "products": 781,
+      "catalogue": 781,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Cefinn": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Rejina Pyo": {
+      "status": "ok",
+      "products": 514,
+      "catalogue": 514,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Paris Georgia": {
+      "status": "failed",
+      "reason": "HTTP Error 500: Internal Server Error",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Loulou de Saison": {
+      "status": "ok",
+      "products": 656,
+      "catalogue": 656,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "Sess\u00f9n": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Soeur": {
+      "status": "ok",
+      "products": 780,
+      "catalogue": 780,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "Marfa Stance": {
+      "status": "ok",
+      "products": 260,
+      "catalogue": 260,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Gestuz": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Sams\u00f8e Sams\u00f8e": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 10,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Holzweiler": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Envelope 1976": {
+      "status": "ok",
+      "products": 165,
+      "catalogue": 165,
+      "currency": "SEK",
+      "last_ok": "2026-12-19"
+    },
+    "Rodebjer": {
+      "status": "ok",
+      "products": 328,
+      "catalogue": 328,
+      "currency": "SEK",
+      "last_ok": "2026-12-19"
+    },
+    "Hope Stockholm": {
+      "status": "ok",
+      "products": 113,
+      "catalogue": 113,
+      "currency": "SEK",
+      "last_ok": "2026-12-19"
+    },
+    "Nanushka": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Vince": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Naadam": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Jenni Kayne": {
+      "status": "ok",
+      "products": 249,
+      "catalogue": 249,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Kotn": {
+      "status": "ok",
+      "products": 1223,
+      "catalogue": 1223,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Quince": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Lemaire": {
+      "status": "ok",
+      "products": 495,
+      "catalogue": 495,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "Tot\u00eame": {
+      "status": "ok",
+      "products": 1960,
+      "catalogue": 1960,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "The Frankie Shop": {
+      "status": "ok",
+      "products": 3000,
+      "catalogue": 3306,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Wales Bonner": {
+      "status": "ok",
+      "products": 30,
+      "catalogue": 30,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Bode": {
+      "status": "ok",
+      "products": 2407,
+      "catalogue": 2407,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Story mfg.": {
+      "status": "ok",
+      "products": 370,
+      "catalogue": 370,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Kartik Research": {
+      "status": "ok",
+      "products": 166,
+      "catalogue": 166,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "Casablanca": {
+      "status": "ok",
+      "products": 2509,
+      "catalogue": 2509,
+      "currency": "EUR",
+      "last_ok": "2026-12-19"
+    },
+    "Goodhood": {
+      "status": "ok",
+      "products": 6000,
+      "catalogue": 9999,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Kith": {
+      "status": "ok",
+      "products": 6000,
+      "catalogue": 10000,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "St\u00fcssy": {
+      "status": "ok",
+      "products": 846,
+      "catalogue": 846,
+      "currency": "USD",
+      "last_ok": "2026-12-19"
+    },
+    "Daily Paper": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 37,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Represent": {
+      "status": "ok",
+      "products": 1451,
+      "catalogue": 1451,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Dover Street Market": {
+      "status": "ok",
+      "products": 5749,
+      "catalogue": 5749,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Hanifa": {
+      "status": "ok",
+      "products": 109,
+      "catalogue": 109,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Christy Dawn": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Mara Hoffman": {
+      "status": "ok",
+      "products": 77,
+      "catalogue": 77,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "LoveShackFancy": {
+      "status": "ok",
+      "products": 1723,
+      "catalogue": 1723,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Spell": {
+      "status": "ok",
+      "products": 563,
+      "catalogue": 563,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Auguste the Label": {
+      "status": "ok",
+      "products": 267,
+      "catalogue": 267,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Sir the Label": {
+      "status": "ok",
+      "products": 549,
+      "catalogue": 549,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Aje": {
+      "status": "ok",
+      "products": 3000,
+      "catalogue": 5287,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Zulu & Zephyr": {
+      "status": "ok",
+      "products": 848,
+      "catalogue": 848,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Kivari": {
+      "status": "ok",
+      "products": 944,
+      "catalogue": 944,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Lack of Color": {
+      "status": "ok",
+      "products": 121,
+      "catalogue": 121,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Rhode": {
+      "status": "failed",
+      "reason": "<urlopen error [Errno -2] Name or service not known>",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Mirror Palais": {
+      "status": "ok",
+      "products": 287,
+      "catalogue": 287,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Danielle Guizio": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 19,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Miaou": {
+      "status": "ok",
+      "products": 315,
+      "catalogue": 315,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Whimsy + Row": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Pixie Market": {
+      "status": "ok",
+      "products": 213,
+      "catalogue": 213,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Hayley Menzies": {
+      "status": "ok",
+      "products": 126,
+      "catalogue": 126,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Olivia Rubin": {
+      "status": "ok",
+      "products": 117,
+      "catalogue": 117,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Shrimps": {
+      "status": "ok",
+      "products": 159,
+      "catalogue": 159,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Lucy & Yak": {
+      "status": "ok",
+      "products": 242,
+      "catalogue": 242,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "L.F.Markey": {
+      "status": "ok",
+      "products": 380,
+      "catalogue": 380,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Ninety Percent": {
+      "status": "ok",
+      "products": 222,
+      "catalogue": 222,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Organic Basics": {
+      "status": "ok",
+      "products": 1839,
+      "catalogue": 1839,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Girlfriend Collective": {
+      "status": "ok",
+      "products": 163,
+      "catalogue": 163,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Seventy + Mochi": {
+      "status": "failed",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Simon Miller": {
+      "status": "ok",
+      "products": 545,
+      "catalogue": 545,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Sandy Liang": {
+      "status": "ok",
+      "products": 222,
+      "catalogue": 222,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Batsheva": {
+      "status": "ok",
+      "products": 163,
+      "catalogue": 163,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Collina Strada": {
+      "status": "ok",
+      "products": 559,
+      "catalogue": 559,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Eckhaus Latta": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 2,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Rat & Boa": {
+      "status": "ok",
+      "products": 420,
+      "catalogue": 420,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Rebecca Vallance": {
+      "status": "ok",
+      "products": 246,
+      "catalogue": 246,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Ulla Johnson": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Gabriela Hearst": {
+      "status": "ok",
+      "products": 1580,
+      "catalogue": 1580,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Brother Vellies": {
+      "status": "ok",
+      "products": 268,
+      "catalogue": 268,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Gymshark": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Tracksmith": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Satisfy": {
+      "status": "ok",
+      "products": 248,
+      "catalogue": 248,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Bandit Running": {
+      "status": "ok",
+      "products": 731,
+      "catalogue": 731,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Ciele Athletics": {
+      "status": "ok",
+      "products": 570,
+      "catalogue": 570,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "District Vision": {
+      "status": "ok",
+      "products": 552,
+      "catalogue": 552,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Norda": {
+      "status": "ok",
+      "products": 147,
+      "catalogue": 147,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Soar Running": {
+      "status": "failed",
+      "reason": "<urlopen error [Errno -5] No address associated with hostname>",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Alo Yoga": {
+      "status": "ok",
+      "products": 702,
+      "catalogue": 702,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Vuori": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Rhone": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Ten Thousand": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Outdoor Voices": {
+      "status": "ok",
+      "products": 446,
+      "catalogue": 446,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Bodega": {
+      "status": "ok",
+      "products": 1729,
+      "catalogue": 1729,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Concepts": {
+      "status": "ok",
+      "products": 1267,
+      "catalogue": 1267,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Packer Shoes": {
+      "status": "ok",
+      "products": 1895,
+      "catalogue": 1895,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Extra Butter": {
+      "status": "ok",
+      "products": 6000,
+      "catalogue": 10000,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Feature": {
+      "status": "ok",
+      "products": 6000,
+      "catalogue": 10000,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Bait": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Lapstone & Hammer": {
+      "status": "ok",
+      "products": 3553,
+      "catalogue": 3553,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Hanon": {
+      "status": "failed",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Naked Copenhagen": {
+      "status": "ok",
+      "products": 2112,
+      "catalogue": 2112,
+      "currency": "DKK",
+      "last_ok": "2026-12-19"
+    },
+    "Wellgosh": {
+      "status": "failed",
+      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Afew": {
+      "status": "ok",
+      "products": 6000,
+      "catalogue": 10000,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Blackstock & Weber": {
+      "status": "ok",
+      "products": 102,
+      "catalogue": 102,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Morjas": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Duke + Dexter": {
+      "status": "ok",
+      "products": 373,
+      "catalogue": 373,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Myrqvist": {
+      "status": "ok",
+      "products": 220,
+      "catalogue": 220,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Jacques Soloviere": {
+      "status": "failed",
+      "reason": "<urlopen error [Errno -2] Name or service not known>",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Meermin": {
+      "status": "ok",
+      "products": 199,
+      "catalogue": 199,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Loake": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Sanders": {
+      "status": "failed",
+      "reason": "HTTP Error 404: File Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Oliver Sweeney": {
+      "status": "ok",
+      "products": 2428,
+      "catalogue": 2428,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Cheaney": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Tricker's": {
+      "status": "ok",
+      "products": 191,
+      "catalogue": 191,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Barker": {
+      "status": "ok",
+      "products": 498,
+      "catalogue": 498,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "G.H. Bass": {
+      "status": "ok",
+      "products": 212,
+      "catalogue": 212,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Yuketen": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 7,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Quoddy": {
+      "status": "ok",
+      "products": 559,
+      "catalogue": 559,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Rancourt & Co": {
+      "status": "ok",
+      "products": 206,
+      "catalogue": 206,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Oak Street Bootmakers": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Common Projects": {
+      "status": "failed",
+      "reason": "<urlopen error timed out>",
+      "kind": "temporary",
+      "kept_previous": 13,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Koio": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Axel Arigato": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 22,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Filling Pieces": {
+      "status": "ok",
+      "products": 428,
+      "catalogue": 428,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Diemme": {
+      "status": "ok",
+      "products": 202,
+      "catalogue": 202,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Paraboot": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 18,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Senso": {
+      "status": "failed",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Alohas": {
+      "status": "ok",
+      "products": 243,
+      "catalogue": 243,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Larroud\u00e9": {
+      "status": "ok",
+      "products": 499,
+      "catalogue": 499,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Mansur Gavriel": {
+      "status": "ok",
+      "products": 230,
+      "catalogue": 230,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Dear Frances": {
+      "status": "ok",
+      "products": 139,
+      "catalogue": 139,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Flattered": {
+      "status": "ok",
+      "products": 255,
+      "catalogue": 255,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "ATP Atelier": {
+      "status": "ok",
+      "products": 262,
+      "catalogue": 262,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Penelope Chilvers": {
+      "status": "ok",
+      "products": 241,
+      "catalogue": 241,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Bobbies": {
+      "status": "failed",
+      "reason": "HTTP Error 403: Forbidden",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Ancient Greek Sandals": {
+      "status": "ok",
+      "products": 1280,
+      "catalogue": 1280,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Carel": {
+      "status": "ok",
+      "products": 269,
+      "catalogue": 269,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Le Monde B\u00e9ryl": {
+      "status": "ok",
+      "products": 299,
+      "catalogue": 299,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Rothy's": {
+      "status": "ok",
+      "products": 748,
+      "catalogue": 748,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Intentionally Blank": {
+      "status": "failed",
+      "reason": "HTTP Error 403: Forbidden",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Nisolo": {
+      "status": "ok",
+      "products": 146,
+      "catalogue": 146,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Cariuma": {
+      "status": "failed",
+      "reason": "HTTP Error 401: Unauthorized",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Sam Edelman": {
+      "status": "failed",
+      "reason": "HTTP Error 403: Forbidden",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Loeffler Randall": {
+      "status": "ok",
+      "products": 1069,
+      "catalogue": 1069,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Jenny Bird": {
+      "status": "ok",
+      "products": 399,
+      "catalogue": 399,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Frahm": {
+      "status": "failed",
+      "reason": "HTTP Error 403: Forbidden",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Hymn London": {
+      "status": "failed",
+      "reason": "<urlopen error [Errno -2] Name or service not known>",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Hamilton and Hare": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Orlebar Brown": {
+      "status": "ok",
+      "products": 1224,
+      "catalogue": 1224,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "John Smedley": {
+      "status": "failed",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "L.E.J": {
+      "status": "failed",
+      "reason": "not JSON (text/html)",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Community Clothing": {
+      "status": "ok",
+      "products": 946,
+      "catalogue": 946,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Rapanui": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Finisterre": {
+      "status": "ok",
+      "products": 803,
+      "catalogue": 803,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Howies": {
+      "status": "ok",
+      "products": 363,
+      "catalogue": 363,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Paynter": {
+      "status": "ok",
+      "products": 280,
+      "catalogue": 280,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Hiut Denim": {
+      "status": "ok",
+      "products": 149,
+      "catalogue": 149,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Lavenham": {
+      "status": "ok",
+      "products": 203,
+      "catalogue": 203,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Grenfell": {
+      "status": "ok",
+      "products": 94,
+      "catalogue": 94,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Lyle & Scott": {
+      "status": "ok",
+      "products": 1442,
+      "catalogue": 1442,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Nudie Jeans": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Filippa K": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Wood Wood": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Tiger of Sweden": {
+      "status": "failed",
+      "reason": "not JSON (text/html;charset=UTF-8)",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Sefr": {
+      "status": "failed",
+      "reason": "not JSON (text/html; charset=utf-8)",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Le Mont St Michel": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Armor Lux": {
+      "status": "ok",
+      "products": 3000,
+      "catalogue": 3946,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Saint James": {
+      "status": "ok",
+      "products": 829,
+      "catalogue": 829,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Gant": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 9,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Barena Venezia": {
+      "status": "ok",
+      "products": 311,
+      "catalogue": 311,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Portuguese Flannel": {
+      "status": "ok",
+      "products": 225,
+      "catalogue": 225,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Beams Plus": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Thom Sweeney": {
+      "status": "ok",
+      "products": 70,
+      "catalogue": 70,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Lardini": {
+      "status": "ok",
+      "products": 191,
+      "catalogue": 191,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Boglioli": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Seasalt Cornwall": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Joanie": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Thought": {
+      "status": "ok",
+      "products": 860,
+      "catalogue": 860,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Sosandar": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "The Fold London": {
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "House of Sunny": {
+      "status": "ok",
+      "products": 139,
+      "catalogue": 139,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Daisy Street": {
+      "status": "ok",
+      "products": 420,
+      "catalogue": 420,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Motel Rocks": {
+      "status": "ok",
+      "products": 3000,
+      "catalogue": 3774,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Hosbjerg": {
+      "status": "ok",
+      "products": 119,
+      "catalogue": 119,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Twist & Tango": {
+      "status": "failed",
+      "reason": "<urlopen error [Errno 111] Connection refused>",
+      "kind": "temporary",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "R\u00e9sum\u00e9": {
+      "status": "ok",
+      "products": 311,
+      "catalogue": 311,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Remain Birger Christensen": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "A-View": {
+      "status": "ok",
+      "products": 980,
+      "catalogue": 980,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Mother of Pearl": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Kate Sheridan": {
+      "status": "ok",
+      "products": 2370,
+      "catalogue": 2370,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Lowie": {
+      "status": "failed",
+      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Hobes": {
+      "status": "failed",
+      "reason": "<urlopen error [Errno -2] Name or service not known>",
+      "kind": "gone",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Jigsaw": {
+      "status": "failed",
+      "reason": "robots.txt disallows /products.json",
+      "kind": "blocked",
+      "kept_previous": 0,
+      "last_ok": null,
+      "fail_days": 31
+    },
+    "Pretty Lavish": {
+      "status": "ok",
+      "products": 1144,
+      "catalogue": 1144,
+      "currency": "GBP",
+      "last_ok": "2026-12-19"
+    },
+    "Ralph Lauren": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Reiss": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Arket": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "COS": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Suitsupply": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "H&M": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Uniqlo": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Zara": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Mango": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "& Other Stories": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Massimo Dutti": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Net-a-Porter (Miu Miu, Prada, Loewe\u2026)": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Mr Porter": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Mytheresa": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Farfetch": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Selfridges": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Liberty London": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Nike": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "adidas": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "On": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "New Balance": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Hoka": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    },
+    "Lululemon": {
+      "status": "skipped",
+      "reason": "source=affiliate (needs feed)",
+      "last_ok": null
+    }
+  }
+}
